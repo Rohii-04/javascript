@@ -1,0 +1,1 @@
+document.writeln("HEll world")

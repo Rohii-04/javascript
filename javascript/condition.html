@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //decision making
+
+        // if else, else if, nested if , switch
+
+        let num = 50
+        if(num>70){
+            console.log("number is greater")
+        }
+        else{
+            console.log("number is lesser")
+        }
+
+
+        //else if - mark
+
+        let time = 19.00
+
+        if(time>9.00 && time<11.00){
+           console.log("first show") 
+        }
+        else if(time>=11.00 & time<13.00){
+            console.log("second show")
+        }
+        else if(time>=13.00 && time<=16.00){
+            console.log("last show")
+        }
+        else{
+            console.log("invalid input")
+        }
+
+
+        let number = -25
+        if(number>0){
+            console.log("positive")
+            if(number%2===1){
+                console.log("odd")
+            }
+            else{
+                console.log("even")
+            }
+        }
+        else{
+            console.log("negative")
+        }
+
+
+        let days = "fri"
+
+        switch(days){
+            case "sun":{
+                console.log("day 1")
+                break;
+            }
+            case "tue":{
+                console.log("day 3")
+                break;
+            }
+
+            default:{
+                console.log("invalid")
+                break;
+            }
+            case "wed":{
+                console.log("day 4")
+                break;
+            }
+            case "thu":{
+                console.log("day 5")
+                break;
+            }
+            case "mon":{
+                console.log("day 2")
+                break;
+            }
+            
+                
+        }
+
+
+
+        // let age = 20
+        // let salary = 100000
+        // let credit = 677
+
+        // if(age>21){
+        //     if(salary>25000){
+        //         if(credit>700){
+        //             console.log("eligible")
+        //         }
+        //         else{
+        //             console.log("not eligible")
+        //         }
+        //     }
+        // }
+
+        //ternary
+
+
+        let vote = 18
+
+        console.log((vote>18) ? "eligible" : "not eligible")
+
+        //spread operator
+        let a = [1,2,3,4]
+        let b = [...a, 5,6,7,8]
+        console.log(b)
+    </script>
+</body>
+</html>

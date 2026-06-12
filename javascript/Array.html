@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let fruit = ["apple","orange", "banana", true, 10]
+        let frt = ["grape", "kiwi"]
+        console.log(fruit)
+        console.log(fruit.length)
+        console.log(fruit.toString())
+        console.log(fruit.at(-2))
+        fruit.push("grape")
+        console.log(fruit)
+        fruit.pop()
+        console.log(fruit)
+        fruit.shift()
+        console.log(fruit)
+        fruit.unshift("berry")
+        console.log(fruit)
+        console.log(fruit.slice(0,4))
+        // console.log(fruit.splice("apple"))
+
+        fruit.splice(2,0, "mango", "berry")
+        console.log(fruit)
+        console.log(fruit.concat(frt))
+
+        console.log(fruit)
+        // console.log
+        // (fruit.flat())
+        // delete fruit
+        // console.log(fruit)
+        console.log(fruit.sort())
+        console.log(fruit.reverse())
+    </script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button onclick="getLocation()">getlocation</button>
+    <h3 id="output"></h3>
+
+    <script>
+        function showPosition(position){
+            lat = position.coords.latitude
+            lon = position.coords.longitude
+
+            document.getElementById('output').innerText = `${lat} and ${lon}`
+        }
+
+        function getLocation(){
+            if(navigator.geolocation){
+                navigator.geolocation.getCurrentPosition(showPosition)
+            }
+            else{
+                document.getElementById("output").innerText = "geolocation not suppprted"
+            }
+        }
+    </script>
+</body>
+</html>

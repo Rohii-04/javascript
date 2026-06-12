@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <input type="text" placeholder="Enter name" id="inp1">
+    <input type="text" placeholder="Enter email" id="inp2">
+    <input type="password" placeholder="Enter password" id="inp3">
+    <button onclick="uploadData()">Submit</button>
+
+
+    <br><br><br>
+
+    <table border="1" width="100%">
+        <thead>
+            <th>username</th>
+            <th>Email</th>
+            <th>Password</th>
+            <th>Action</th>
+        </thead>
+        <tbody id="tbody">
+
+        </tbody>
+    </table>
+
+    <script>
+        //crud - create(post), read(get), updated(put), delete
+
+        const inp1 = document.getElementById("inp1")
+        const inp2 = document.getElementById("inp2")
+        const inp3 = document.getElementById("inp3")
+
+        const api_url = "https://69980264d66520f95f1647e2.mockapi.io/user"
+
+        function uploadData() {
+            username = inp1.value
+            email = inp2.value
+            password = inp3.value
+            const obj = {
+                username,
+                email,
+                password
+            }
+
+            fetch(api_url, {
+                method: "POST",
+                headers: {
+                    'content-type': 'application/json'
+                },
+                body: JSON.stringify(obj)
+            })
+            alert("data uploaded")
+            window.location.reload()
+        }
+
+        async function showData() {
+            const getdata = await fetch(api_url)
+            const res = await getdata.json()
+            const tbody = document.getElementById("tbody")
+
+            tbody.innerHTML = res.map((data) =>
+                `<tr>
+                <td>${data.username}</td>
+                <td>${data.email}</td>
+                <td>${data.password}</td>
+                <td><button onclick="updateData(${data.id})">edit</button>  <button onclick=DeleteData(${data.id})>delete</button></td>
+                </tr>`
+            ).join("")
+        }
+        showData()
+
+        async function updateData(id){
+            const a = prompt("enter your username")
+            const b = prompt("enter your email")
+            const c = prompt("enter password")
+
+            const obj1 = {
+                username:a,
+                email:b,
+                password:c
+            }
+
+            fetch(`${api_url}/${id}`,{
+                method:"PUT",
+                headers:{
+                    'content-type':"application/json"
+                },
+                body:JSON.stringify(obj1)
+            })
+            alert("data updated")
+            window.location.reload()
+
+        }
+
+        async function DeleteData(id){
+            fetch(`${api_url}/${id}`,{
+                method:"DELETE"
+            })
+            alert("data deleted")
+            window.location.reload()
+        }
+    </script>
+</body>
+
+</html>

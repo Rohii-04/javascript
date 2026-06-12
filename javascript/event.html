@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <button>submit</button> 
+
+   <img>
+
+   <script>
+    let btn = document.getElementsByTagName("button")
+    let im = document.getElementsByTagName("img")
+
+    // btn[0].addEventListener("click", ()=>{
+    //     alert("button clicked")
+    // })
+      btn[0].addEventListener("dblclick", ()=>{
+        alert("button clicked")
+    })
+
+    btn[0].addEventListener("mouseover", ()=>{
+        im[0].setAttribute("src", "https://m.media-amazon.com/images/I/41AzQgd3PKL.jpg")
+    })
+
+     btn[0].addEventListener("mouseout", ()=>{
+        im[0].setAttribute("src", "                                                                 ")
+    })
+   </script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <progress min="0" max="100" value="40"></progress>
+    <script>
+        //obeject - store element in key-value pair
+
+        const person = [{
+            name:"hari",
+            place:"cbe",
+            number:87676
+        },
+         {
+            name:"rohithya",
+            address:{
+                street_name:"ram nagar",
+                place:"cbe",
+                country:"india"
+            },
+            number:"8767647"
+        }]
+
+        console.log(person[1].address.street_name)
+
+        const person1 = `{
+            "name":"hari",
+            "place":"cbe",
+            "number":"87676"
+        }`
+        console.log(person1)
+    </script>
+</body>
+</html>

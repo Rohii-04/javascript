@@ -1,0 +1,173 @@
+.background{
+    background-image:url(./images/banner.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+    background-attachment: fixed;
+
+}
+
+*{
+    margin: 0%;
+    padding: 0%;
+}
+
+.table ol{
+    text-align:right;
+    padding-right: 20px;
+    
+}
+
+.table ol :hover{
+    color: yellow;
+    cursor: pointer;
+    
+}
+
+.table ol li{
+    font-size: 18px;
+    list-style: none;
+    padding: 10px;
+    display: inline;
+}
+
+.nav-bar h2{
+    color: azure;
+    text-align: center;
+    font-size: 50px;
+    padding-top: 200px;
+    
+}
+
+.nav-bar h2 span{
+    color: yellow;
+}
+
+.content h3{
+    color: azure;
+    font-size: 20px;
+    text-align: center;
+    padding:30px ;
+    font-style: inherit;
+}
+
+
+.btn button{
+    color: yellow;
+    font-size: 20px;
+    padding: 10px;
+    background-color:dimgray;
+    font-weight: bold;
+}
+
+.btn{
+    text-align: center;
+    
+}
+
+.Yellow{
+    text-align: center;
+}
+
+.Yellow button{
+    color: yellow;
+    font-size: 20px;
+    padding: 10px;
+    background-color: transparent;
+    font-weight: bold;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.bottom{
+    padding: 40px;
+    font-size: 50px;
+    text-align: center;
+}
+
+.paragraph p{
+    font-size: 20px;
+    padding: 40px;
+    text-align: center;
+    line-height: 25px;
+}
+
+.navy{
+    text-align: center;
+    padding-left: 50px;
+    display: flex;
+    flex-direction: row;
+    color: black;
+    
+}
+
+.main h1{
+    text-align: center;
+    padding: 100px;
+}
+
+.main p{
+    text-align: center;
+    padding: 1px;
+}
+
+.col{
+   /* background-image: url(./images/front-page-project-4.jpg); */
+   column-count: 4;
+   background-repeat: no-repeat;
+   height: 50vh;
+   
+}
+
+.col img{
+    width: 100%;
+}
+
+.swiper1{
+    background-image: url(./images/testiomnials-background.jpg);
+    text-align: center;
+    background-repeat: no-repeat;
+    color: black;
+    width: 100%;
+    height: 100vh;
+    font-size: 50px;
+
+}
+
+swiper-container {
+      width: 100%;
+      height: 100%;
+    }
+
+    swiper-slide {
+      text-align: center;
+      font-size: 18px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+    }
+
+    swiper-slide img {
+      display: block;
+      width: 10%;
+      height: 15%;
+      object-fit: cover;
+      border-radius: 200px;
+    }
+
+     swiper-slide p{
+        border: 1px solid purple;
+        background-color: purple;
+        color: white;
+     }
+
+
+
+
+
+
+

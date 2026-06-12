@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        ol li:first-child{
+            color:brown;
+        }
+
+        ol li:last-child{
+            color:brown;
+        }
+
+        ol li:nth-child(3){
+            color:blueviolet
+        }
+
+        input[type="checkbox"]:checked{
+            box-shadow: 2px 2p 10px black;
+        }
+
+        
+        h1:hover{
+            color:green;
+            background-color: blueviolet;
+            cursor: pointer;
+        }
+
+        body::selection{
+            background-color: aqua;
+            color: blue;
+        }
+
+        h1 span::before{
+            content:"😉";
+        }
+        
+
+        input[type="checkbox"]:checked{
+            box-shadow: 3px 2px 20px rgb(14, 8, 8);
+        }
+        
+    </style>
+</head>
+<body>
+    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Tenetur corrupti perspiciatis neque magni beatae in consequatur explicabo nobis at amet voluptatibus fugit suscipit laboriosam ipsum, totam omnis eaque reprehenderit necessitatibus.</p>
+    <h1>Lorem ipsum dolor sit amet consectetur adipisicing elit. <span>Repudiandae libero, earum enim sunt illo tempore corporis</span> architecto quod quidem. Molestiae perspiciatis voluptas, quibusdam qui amet tempora laborum possimus vitae similique?</h1>
+    <input type="text" placeholder="enter the name">
+
+    <button disabled>Submit</button>
+    <button>Submit</button>
+    <button disabled>Submit</button>
+    <button>Submit</button>
+    <button>Submit</button>
+    <ol>
+        <li>Orange</li>
+        <li>Orange</li>
+        <li>Orange</li>
+        <li>Orange</li>
+        <li>Orange</li>
+    </ol>
+
+    <input type="checkbox" checked>
+</body>
+</html>

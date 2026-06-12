@@ -1,0 +1,18 @@
+.background{
+    background-color: aqua;
+    
+}
+
+.content{
+    background-image: url(./stylesheet/download.jfif);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 600px; 
+    /* background-position: left; */
+    background-attachment: fixed;
+    
+}
+
+.content h1{
+    backdrop-filter: blur(20px);
+}
